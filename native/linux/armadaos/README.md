@@ -16,5 +16,5 @@ connection to the bottom screen:
 Build on ARM64 Linux with gcc, pkg-config, wayland-scanner, libwayland-dev and wayland-protocols:
 `sh build.sh`. Put the result in the installed game's `data` folder.
 
-Tested on an AYN Thor from Steam: both pictures, gamepad, a tap on the map, full speed. Not tested:
-pinch zoom, rumble.
+Tested on an AYN Thor from Steam: both pictures, gamepad, taps and pinch zoom on the map, full speed. Not
+tested: rumble.
